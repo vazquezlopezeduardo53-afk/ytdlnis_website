@@ -1,48 +1,19 @@
-<p align="center">
-	<br>
-	<a href="https://ytdlnis.org">
-		<img src="./.github/assets/logo.png" width="90"/>
-	</a>
-</p>
+Audit this site for accessibility issues and fix them.
 
-<h1 align="center">YTDLnis <a href="#">Website</a></h1>
-<h3 align="center">Android Video/Audio Downloader app using yt-dlp</h3>
+Pages to audit: {{PAGES}}
+Focus areas: {{FOCUS_AREAS}}
 
-<p align="center">
-	<a title="Netlify deployment" href="https://app.netlify.com/sites/ytdlniswebsite/deploys">
-		<img src="https://api.netlify.com/api/v1/badges/95d9e2f8-42ae-4e40-8c99-82b870c51e1a/deploy-status">
-	</a>
-	<br>
-	<br>
-</p>
+Start with shared layouts and reusable components — fixes there propagate to every page that uses them. Then check individual pages. If no pages are specified, audit the homepage and up to 5 other key pages (pages with forms, navigation, or interactive elements).
 
-<h3 align="center">Contributing</h3>
+If focus areas are specified, prioritize those. Otherwise, check and fix all of the following:
 
-<p align="center">
-	<a href="./CODE_OF_CONDUCT.md">Code of conduct</a>
-	·
-	<a href="./CONTRIBUTING.md">Contributing guide</a>
-	·
-	<a href="https://ytdlnis.org/sandbox/style-guide/">Project style guide</a>
-</p>
+Images: Add descriptive alt text to all <img> tags. Use alt="" for decorative images only.
+Form labels: Ensure every form input has an associated <label>. Add aria-label to icon-only buttons.
 
-<p align="center">Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.</p>
+Heading hierarchy: Ensure one <h1> per page and no skipped levels (e.g., <h2> straight to <h4>).
 
-<h3 align="center">License</h3>
+ARIA attributes: Add missing role, aria-label, and aria-expanded attributes to interactive elements like menus, modals, and dropdowns.
 
-## 📄 License
+Keyboard focus: Add visible focus styles (:focus-visible) to all interactive elements. Ensure modals and dropdowns trap focus when open.
 
-[GNU GPL v3.0](https://github.com/deniscerri/ytdlnis/blob/main/LICENSE)
-
-⚠️  Warning <br>
-
-Except for the source code licensed under the GPLv3 license, all other parties are prohibited from using the 'YTDLnis' name as a downloader app, and the same is true for its derivatives. Derivatives include but are not limited to forks and unofficial builds.
-
-<h3 align="center">Credits</h3>
-
-<p align="center">Thank you to all the people who have already contributed!</p>
-<p align="right">
-	<a href="https://github.com/deniscerri/ytdlnis/graphs/contributors">
-		<img src="https://contrib.rocks/image?repo=deniscerri/ytdlnis_website" width="300"/>
-	</a>
-</p>
+Language: Add a lang attribute to the <html> tag if missing.
